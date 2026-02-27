@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you/
 
-Sitemap: https://pennycounter.co.za/sitemap.xml
+Sitemap: https://example.pennycounter.co.za/sitemap.xml

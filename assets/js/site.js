@@ -45,7 +45,8 @@ submenuToggles.forEach((button) => {
 
   button.addEventListener("click", () => {
     if (desktopMedia.matches) {
-      window.location.assign("/services/");
+      const isOpen = item.classList.toggle("is-open");
+      button.setAttribute("aria-expanded", String(isOpen));
       return;
     }
 
