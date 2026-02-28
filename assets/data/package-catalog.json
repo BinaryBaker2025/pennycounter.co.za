@@ -1,0 +1,58 @@
+[
+  {
+    "id": "startup-company-registration",
+    "name": "Startup Company Registration",
+    "description": "A once-off package for new businesses that need formal company setup completed correctly from the start.",
+    "amountZar": 3200,
+    "currency": "ZAR",
+    "purchasable": true,
+    "billingType": "once_off",
+    "includes": [
+      "CIPC company registration support",
+      "Founding document guidance",
+      "Basic setup direction for the next admin steps"
+    ]
+  },
+  {
+    "id": "sars-registration-support",
+    "name": "SARS Registration Support",
+    "description": "A fixed-price once-off package for business owners who need SARS profile setup and registration help.",
+    "amountZar": 650,
+    "currency": "ZAR",
+    "purchasable": true,
+    "billingType": "once_off",
+    "includes": [
+      "SARS registration support",
+      "Profile setup guidance",
+      "Clarity on the relevant registration pathway"
+    ]
+  },
+  {
+    "id": "income-tax-return-filing",
+    "name": "Income Tax Return Filing",
+    "description": "A once-off filing package for clients who need document review, return preparation and submission support.",
+    "amountZar": 2500,
+    "currency": "ZAR",
+    "purchasable": true,
+    "billingType": "once_off",
+    "includes": [
+      "Document review and preparation support",
+      "Return filing assistance",
+      "Submission guidance and follow-through"
+    ]
+  },
+  {
+    "id": "monthly-accounting-payroll",
+    "name": "Monthly Accounting & Payroll",
+    "description": "Tailored monthly bookkeeping, payroll and recurring compliance support priced according to business complexity.",
+    "amountZar": null,
+    "currency": "ZAR",
+    "purchasable": false,
+    "billingType": "quote",
+    "includes": [
+      "Bookkeeping and recurring reporting support",
+      "Payroll administration and employer filing support",
+      "VAT, PAYE and ongoing compliance assistance"
+    ]
+  }
+]

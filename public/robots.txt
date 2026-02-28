@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you/
+Disallow: /checkout/
+Disallow: /order-success/
+Disallow: /order-cancelled/
+
+Sitemap: https://pennycounter.co.za/sitemap.xml

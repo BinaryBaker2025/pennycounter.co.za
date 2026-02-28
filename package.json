@@ -1,0 +1,25 @@
+{
+  "name": "the-penny-counter-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React website and Netlify commerce functions for The Penny Counter.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check:functions": "node --check netlify/functions/create-checkout.js && node --check netlify/functions/order-status.js && node --check netlify/functions/payment-webhook.js && node --check netlify/functions/payment-cancel.js",
+    "check": "npm run build && npm run check:functions"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.98.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-helmet-async": "2.0.5",
+    "react-router-dom": "7.13.1",
+    "resend": "6.9.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.1.4",
+    "vite": "7.3.1"
+  }
+}
